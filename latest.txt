@@ -1,7 +1,7 @@
-version=7
-name=0.7
-file=MyMaps-0.7.apk
-size=30055820
-sha256=ee0b137e962eb48a1d76a305b6b32465cc8950c85539f1a856975f239b8056e8
+version=8
+name=0.8
+file=MyMaps-0.8.apk
+size=30086420
+sha256=1ab8a0cb966fdb9b2b25cbe347c6300a046c4e9bb722b2b7ee83b37e350493ec
 minSdk=26
-notes=Bush fires and warnings on the map, Help in Menu, and a check that your location settings are on.
+notes=New Layers button with satellite and terrain maps, petrol, rest stops and more. Share a place from Google Maps to MyMaps. Google Maps in half the screen.
