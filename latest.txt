@@ -1,7 +1,7 @@
-version=9
-name=0.9
-file=MyMaps-0.9.apk
-size=30101120
-sha256=7a0570005bc4381417c08534d4c447c05514bf97a6e45a4c6847fd44fa1518df
+version=10
+name=0.10
+file=MyMaps-0.10.apk
+size=30106512
+sha256=a050e5a974ced47a829944d9f59978b7a1fef522d133425f308bae64d6a38888
 minSdk=26
-notes=Choose between routes: up to three ways on the map, each with its time and distance. The suggested one stands out most. Works without signal.
+notes=MyMaps can learn your usual routes and offer them beside the suggested one. Your drives stay on your phone. Turn it off or delete them in Menu, Your drives.
