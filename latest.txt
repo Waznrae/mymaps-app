@@ -1,0 +1,7 @@
+version=3
+name=0.3
+file=MyMaps-0.3.apk
+size=21640801
+sha256=ab3791a0f8a570e0712ebe446422bba3015cefdd91068bab3ab111210a4f714e
+minSdk=26
+notes=MyMaps can now update itself while it is closed.
