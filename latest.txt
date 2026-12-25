@@ -1,7 +1,7 @@
-version=4
-name=0.4
-file=MyMaps-0.4.apk
-size=22146976
-sha256=784a9652ed3c79b2f0988707979f3474f427dfb441552c753ca1a8045b654beb
+version=5
+name=0.5
+file=MyMaps-0.5.apk
+size=29590213
+sha256=f33dc0857704a1b4ae3e4bfeca0ae8828c3de9d724318fd74906f2cec1de63ff
 minSdk=26
-notes=Main Roads closures, roadworks and incidents, and an offline map of all of WA.
+notes=Spoken directions that work without signal, and go around roads Main Roads lists as closed.
