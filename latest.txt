@@ -1,7 +1,7 @@
-version=5
-name=0.5
-file=MyMaps-0.5.apk
-size=29590213
-sha256=f33dc0857704a1b4ae3e4bfeca0ae8828c3de9d724318fd74906f2cec1de63ff
+version=6
+name=0.6
+file=MyMaps-0.6.apk
+size=29592929
+sha256=0c1f256be42c3e8649cf043acb5bd501e891a3b156614c5691d9ebbba862142c
 minSdk=26
-notes=Spoken directions that work without signal, and go around roads Main Roads lists as closed.
+notes=Centre and the map now find you indoors, using Wi-Fi and phone towers when GPS can't be heard.

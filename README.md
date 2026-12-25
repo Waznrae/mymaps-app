@@ -1,6 +1,6 @@
 # MyMaps
 
-[Download MyMaps 0.5 for Android](MyMaps-0.5.apk?raw=true)
+[Download MyMaps 0.6 for Android](MyMaps-0.6.apk?raw=true)
 
 After the first install, MyMaps updates itself.
 
