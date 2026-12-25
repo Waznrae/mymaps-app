@@ -1,7 +1,7 @@
-version=6
-name=0.6
-file=MyMaps-0.6.apk
-size=29592929
-sha256=0c1f256be42c3e8649cf043acb5bd501e891a3b156614c5691d9ebbba862142c
+version=7
+name=0.7
+file=MyMaps-0.7.apk
+size=30055820
+sha256=ee0b137e962eb48a1d76a305b6b32465cc8950c85539f1a856975f239b8056e8
 minSdk=26
-notes=Centre and the map now find you indoors, using Wi-Fi and phone towers when GPS can't be heard.
+notes=Bush fires and warnings on the map, Help in Menu, and a check that your location settings are on.
