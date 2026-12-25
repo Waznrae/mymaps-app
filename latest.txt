@@ -1,7 +1,7 @@
-version=12
-name=0.12
-file=MyMaps-0.12.apk
-size=30203976
-sha256=ec901201453894834648d6faa2a1ed8fa7b550be4b2ddef372df06a73ee2c5ad
+version=13
+name=0.13
+file=MyMaps-0.13.apk
+size=30210728
+sha256=3f0d16c6f1a4d2250d046accd9d170f227a428ea0a77ebb4b95cdb1d7651aac7
 minSdk=26
-notes=Today's petrol prices from FuelWatch, warnings before long stretches with no petrol, break reminders, and trips you can plan and save.
+notes=A Road blocked button, clearer arriving when you park nearby, today's petrol prices from FuelWatch, warnings before long stretches with no petrol, break reminders, and saved trips.
