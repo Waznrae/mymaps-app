@@ -1,7 +1,7 @@
-version=11
-name=0.11
-file=MyMaps-0.11.apk
-size=30130536
-sha256=b1f2889eab9be0991d40a33437d0acc4831b85fa6c07171ee1fa45ced83d1109
+version=12
+name=0.12
+file=MyMaps-0.12.apk
+size=30203976
+sha256=ec901201453894834648d6faa2a1ed8fa7b550be4b2ddef372df06a73ee2c5ad
 minSdk=26
-notes=Change a route: tap a road to go that way or avoid it, and add stops such as petrol in any order. Works without signal.
+notes=Today's petrol prices from FuelWatch, warnings before long stretches with no petrol, break reminders, and trips you can plan and save.
