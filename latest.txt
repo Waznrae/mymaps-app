@@ -1,7 +1,7 @@
-version=10
-name=0.10
-file=MyMaps-0.10.apk
-size=30106512
-sha256=a050e5a974ced47a829944d9f59978b7a1fef522d133425f308bae64d6a38888
+version=11
+name=0.11
+file=MyMaps-0.11.apk
+size=30130536
+sha256=b1f2889eab9be0991d40a33437d0acc4831b85fa6c07171ee1fa45ced83d1109
 minSdk=26
-notes=MyMaps can learn your usual routes and offer them beside the suggested one. Your drives stay on your phone. Turn it off or delete them in Menu, Your drives.
+notes=Change a route: tap a road to go that way or avoid it, and add stops such as petrol in any order. Works without signal.
