@@ -1,7 +1,7 @@
-version=8
-name=0.8
-file=MyMaps-0.8.apk
-size=30086420
-sha256=1ab8a0cb966fdb9b2b25cbe347c6300a046c4e9bb722b2b7ee83b37e350493ec
+version=9
+name=0.9
+file=MyMaps-0.9.apk
+size=30101120
+sha256=7a0570005bc4381417c08534d4c447c05514bf97a6e45a4c6847fd44fa1518df
 minSdk=26
-notes=New Layers button with satellite and terrain maps, petrol, rest stops and more. Share a place from Google Maps to MyMaps. Google Maps in half the screen.
+notes=Choose between routes: up to three ways on the map, each with its time and distance. The suggested one stands out most. Works without signal.
