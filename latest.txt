@@ -1,7 +1,7 @@
-version=19
-name=0.19
-file=MyMaps-0.19.apk
-size=35463486
-sha256=e10ecbfc2e8b2f87405b9b690d459d5cfbc38b0183555ba66957cf54857e3b9c
+version=20
+name=0.20
+file=MyMaps-0.20.apk
+size=36020304
+sha256=f8f4b7a8f46a73c98831bf2f266d29cb1b695f39e2d31b26f945a5842bfbedd4
 minSdk=26
-notes=Pause a trip for a break, then resume from wherever you are.
+notes=4WD tracks, walking trails and tourist spots, on the map and in Search, with spoken directions along tracks and trails
