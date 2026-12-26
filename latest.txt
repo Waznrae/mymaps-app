@@ -1,7 +1,7 @@
-version=18
-name=0.18
-file=MyMaps-0.18.apk
-size=35455886
-sha256=14d144c765b927833323e9e7ef6d500d70cc808e6c6d16ccf73ac8149d0ff3d5
+version=19
+name=0.19
+file=MyMaps-0.19.apk
+size=35463486
+sha256=e10ecbfc2e8b2f87405b9b690d459d5cfbc38b0183555ba66957cf54857e3b9c
 minSdk=26
-notes=The rest of the world is on the map, and a gold star opens your saved places.
+notes=Pause a trip for a break, then resume from wherever you are.
