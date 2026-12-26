@@ -1,7 +1,7 @@
-version=17
-name=0.17
-file=MyMaps-0.17.apk
-size=34839904
-sha256=31d420bc17afcc1b358a00c712d18413907385787a783973ae8dd3a8906b9ac2
+version=18
+name=0.18
+file=MyMaps-0.18.apk
+size=35455886
+sha256=14d144c765b927833323e9e7ef6d500d70cc808e6c6d16ccf73ac8149d0ff3d5
 minSdk=26
-notes=Addresses from your contacts keep their street. Choose the order of your saved places.
+notes=The rest of the world is on the map, and a gold star opens your saved places.
