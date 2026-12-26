@@ -1,7 +1,7 @@
-version=15
-name=0.15
-file=MyMaps-0.15.apk
-size=34834604
-sha256=541dc75fba4d0a7ca68223eeda77681636ed9eb0bf854e568a32191886cf15e8
+version=16
+name=0.16
+file=MyMaps-0.16.apk
+size=34834692
+sha256=421c1b44eed5e189a7940bd65b834d3056f2e184d25326e358de187169276f76
 minSdk=26
-notes=Smaller map buttons with icons. Search finds house numbers and shows suburbs, and saved places show their address.
+notes=Smaller, coloured map icons. Search finds house numbers and shows suburbs, and saved places show their address.
