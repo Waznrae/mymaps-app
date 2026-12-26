@@ -1,7 +1,7 @@
-version=20
-name=0.20
-file=MyMaps-0.20.apk
-size=36020304
-sha256=f8f4b7a8f46a73c98831bf2f266d29cb1b695f39e2d31b26f945a5842bfbedd4
+version=21
+name=0.21
+file=MyMaps-0.21.apk
+size=36049548
+sha256=7343c0f408535abea92f7c204b96101dd706527d060206fa684f772dd3be2147
 minSdk=26
-notes=4WD tracks, walking trails and tourist spots, on the map and in Search, with spoken directions along tracks and trails
+notes=Open trail files you download from Trails WA, AllTrails, Garmin Explore and other places. Tap Menu, then Open a trail file. Your trails show on the map and in Search, with spoken directions.
