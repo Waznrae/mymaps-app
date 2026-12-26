@@ -1,7 +1,7 @@
-version=13
-name=0.13
-file=MyMaps-0.13.apk
-size=30210728
-sha256=3f0d16c6f1a4d2250d046accd9d170f227a428ea0a77ebb4b95cdb1d7651aac7
+version=14
+name=0.14
+file=MyMaps-0.14.apk
+size=34827300
+sha256=16ef35fa00bcd700918810a2fa888c00b5e45c7a5e179e6590e3a0fb3aacbacf
 minSdk=26
-notes=A Road blocked button, clearer arriving when you park nearby, today's petrol prices from FuelWatch, warnings before long stretches with no petrol, break reminders, and saved trips.
+notes=Search finds house numbers and shows the suburb under every street. Saved places show their address, including ones you saved earlier.
