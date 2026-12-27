@@ -1,7 +1,7 @@
-version=21
-name=0.21
-file=MyMaps-0.21.apk
-size=36049548
-sha256=7343c0f408535abea92f7c204b96101dd706527d060206fa684f772dd3be2147
+version=22
+name=0.22
+file=MyMaps-0.22.apk
+size=36276797
+sha256=cde21482e6fca39bb113f5e08a237510c50a6ce4476bd048e6ea67e928ac3a05
 minSdk=26
-notes=Open trail files you download from Trails WA, AllTrails, Garmin Explore and other places. Tap Menu, then Open a trail file. Your trails show on the map and in Search, with spoken directions.
+notes=Record your path and go back, send your location, campsites and toilets, BOM weather, hills on trails, and pins with photos
