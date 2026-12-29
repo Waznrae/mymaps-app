@@ -1,7 +1,7 @@
-version=22
-name=0.22
-file=MyMaps-0.22.apk
-size=36276797
-sha256=cde21482e6fca39bb113f5e08a237510c50a6ce4476bd048e6ea67e928ac3a05
+version=23
+name=0.23
+file=MyMaps-0.23.apk
+size=36312039
+sha256=da74a49e861ad698131fa95472f557401b69e0ff370d30452e3992e3129457d8
 minSdk=26
-notes=Record your path and go back, send your location, campsites and toilets, BOM weather, hills on trails, and pins with photos
+notes=Offline maps for the Northern Territory: the map, search, directions and speed limits, in Menu under Offline maps. The other states are coming.
