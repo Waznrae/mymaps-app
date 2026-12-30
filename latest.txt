@@ -1,7 +1,7 @@
-version=23
-name=0.23
-file=MyMaps-0.23.apk
-size=36312039
-sha256=da74a49e861ad698131fa95472f557401b69e0ff370d30452e3992e3129457d8
+version=24
+name=0.24
+file=MyMaps-0.24.apk
+size=36316795
+sha256=0c247016b902b6db44ab6764dba7694c5470e5be9529d2ca8bfc86092cb3507c
 minSdk=26
-notes=Offline maps for the Northern Territory: the map, search, directions and speed limits, in Menu under Offline maps. The other states are coming.
+notes=Offline maps for every state: South Australia, Queensland, New South Wales and the ACT, Victoria and Tasmania join the Northern Territory in Menu, under Offline maps. The Satellite view changes to the normal map outside WA, because its photos are only of WA. The map says when a state isn't on your phone yet, and one tap gets it.
