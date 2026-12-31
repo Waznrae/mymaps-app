@@ -1,7 +1,7 @@
-version=26
-name=0.26
-file=MyMaps-0.26.apk
-size=36318035
-sha256=c8a4799820aa3a108801eb2c6312ab41c9c8dc64ca553c0e134d1a2ae05371cb
+version=27
+name=0.27
+file=MyMaps-0.27.apk
+size=36321011
+sha256=0493cc6273f77d18d600b6452944577a7e2f7ec409104171330e2f4a6fd87b01
 minSdk=26
-notes=While you drive, the map goes back to your car by itself about 15 seconds after the last touch of the screen.
+notes=When a new version is ready, a box on the map says so. Tap Update now to put it in.
