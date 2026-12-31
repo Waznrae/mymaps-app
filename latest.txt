@@ -1,7 +1,7 @@
-version=31
-name=0.31
-file=MyMaps-0.31.apk
-size=36365056
-sha256=f7bb2ece8a6e9a32f52cb2a23648bf35e0ec78666422888850ccc6b857625c7a
+version=32
+name=0.32
+file=MyMaps-0.32.apk
+size=36365404
+sha256=7842e31eeccd59d02eb0007785c26ae70192bbc51eca24c2d87044b4c5d5fa5d
 minSdk=26
-notes=The update box now reminds you to turn Auto Blocker off first, with a button that opens it. Directions can also start from somewhere else: tap Change beside From.
+notes=Choosing your own icon now changes it on the map at once, and MyMaps says so if it is still waiting for GPS.
