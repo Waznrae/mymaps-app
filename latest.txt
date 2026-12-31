@@ -1,7 +1,7 @@
-version=32
-name=0.32
-file=MyMaps-0.32.apk
-size=36365404
-sha256=7842e31eeccd59d02eb0007785c26ae70192bbc51eca24c2d87044b4c5d5fa5d
+version=33
+name=0.33
+file=MyMaps-0.33.apk
+size=36366745
+sha256=55e57729635b3a5b40ae97a88fc2ac7dc98a656fdb7c419e87e0975401bad268
 minSdk=26
-notes=Choosing your own icon now changes it on the map at once, and MyMaps says so if it is still waiting for GPS.
+notes=The Road blocked button is now a small round button with an orange and white barrier, in line with the others.
