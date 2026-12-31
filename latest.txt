@@ -1,7 +1,7 @@
-version=29
-name=0.29
-file=MyMaps-0.29.apk
-size=36362616
-sha256=12c6599412247350b0413a3eb2fcc24889194bc2b58cace33d387295e195668e
+version=30
+name=0.30
+file=MyMaps-0.30.apk
+size=36363944
+sha256=87f1f894727d727806eca841f3dfaff6be773dd49404e529ffb6ce344bfb205d
 minSdk=26
-notes=Searching for a town now opens the map at that town. Choose your own icon, such as a 4WD, caravan or quad bike: tap Layers and scroll down to Your icon. The Menu has little pictures beside each item.
+notes=Directions can start from somewhere else: tap Change beside From. The box for a new version no longer goes missing, and MyMaps tells you when it has updated itself.
