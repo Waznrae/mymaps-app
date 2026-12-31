@@ -1,7 +1,7 @@
-version=30
-name=0.30
-file=MyMaps-0.30.apk
-size=36363944
-sha256=87f1f894727d727806eca841f3dfaff6be773dd49404e529ffb6ce344bfb205d
+version=31
+name=0.31
+file=MyMaps-0.31.apk
+size=36365056
+sha256=f7bb2ece8a6e9a32f52cb2a23648bf35e0ec78666422888850ccc6b857625c7a
 minSdk=26
-notes=Directions can start from somewhere else: tap Change beside From. The box for a new version no longer goes missing, and MyMaps tells you when it has updated itself.
+notes=The update box now reminds you to turn Auto Blocker off first, with a button that opens it. Directions can also start from somewhere else: tap Change beside From.
