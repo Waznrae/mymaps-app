@@ -1,7 +1,7 @@
-version=27
-name=0.27
-file=MyMaps-0.27.apk
-size=36321011
-sha256=0493cc6273f77d18d600b6452944577a7e2f7ec409104171330e2f4a6fd87b01
+version=28
+name=0.28
+file=MyMaps-0.28.apk
+size=36326599
+sha256=2aa9297c88d6b9e2cdc1e44fefcc44a243d4baec975b508e9bb449237404bcc7
 minSdk=26
-notes=When a new version is ready, a box on the map says so. Tap Update now to put it in.
+notes=You can now have favourites at the top of Saved, in your own order. Turn it on in Menu: Favourites first in Saved places.
