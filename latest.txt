@@ -1,7 +1,7 @@
-version=25
-name=0.25
-file=MyMaps-0.25.apk
-size=36317543
-sha256=6f8c3326f57940114cc237f68b241438f3464b819176cf57726aa247f44f6a1e
+version=26
+name=0.26
+file=MyMaps-0.26.apk
+size=36318035
+sha256=c8a4799820aa3a108801eb2c6312ab41c9c8dc64ca553c0e134d1a2ae05371cb
 minSdk=26
-notes=Search now takes the map to a town far away, such as Darwin, when you tap Show these on the map or Map. Before, it stayed near you.
+notes=While you drive, the map goes back to your car by itself about 15 seconds after the last touch of the screen.
